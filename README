@@ -1,0 +1,27 @@
+#DESCRIPTION DU PROJET 
+#Mission:
+  M1, M2 et M3 — mission commune (chacun sur son fichier et sa branche) :
+1. Accepter l'invitation de M4, puis cloner le dépôt (git clone) ; vérifier avec git status ; créer sa branche (git switch -c <branche>) et contrôler avec git branch.
+2. Créer son fichier avec le code fourni. Faire au moins 2 commits sous votre identité (git add <fichier> puis git 
+commit -m "message explicite") ; contrôler avec git log --oneline.
+3. Publier la branche (git push -u origin <branche>) et ouvrir sur GitHub une Pull Request vers main (titre explicite : 
+[HTML] …, [CSS] …, [JS] …).
+4. Après les fusions de M4 : git switch main puis git pull ; tester la page dans le navigateur.
+M4 — intégration et coordination GitHub :
+• Créer le dépôt sur GitHub (avec un README), inviter M1, M2, M3 (Settings › Collaborators), puis cloner et créer 
+feature-readme.
+• Rédiger README.md (description du projet, tableau de répartition de l'équipe) : 2 commits au moins, puis git push -u 
+origin feature-readme.
+• Relire les 3 Pull Requests (onglet « Files changed »), laisser au moins 2 commentaires de revue, puis les fusionner dans 
+l'ordre HTML › CSS › JS (« Merge pull request », pas de Squash).
+• Mettre à jour main : git switch main, git pull, git merge feature-readme -m "Fusion de la branche 
+feature-readme", git push. Prévenir l'équipe, vérifier l'application, puis lever la main pour le contrôle.
+Règles : toujours utiliser -m avec git commit et git merge ; user.name doit contenir vos vrais prénom et nom (git config -
+global user.name). Repères de temps : dépôt prêt à 10 min, Pull Requests ouvertes à 35 min, fusions terminées à 50 min. Le 
+contrôle comprend la vérification du dépôt, un test de la page et 2 questions orales par étudiant
+
+#  Rôles et branches:
+ M1 · HTML-> feature-html-> index.html
+ M2 · CSS-> feature-css-> style.css
+ M3 · JAVASCRIPT-> feature-js-> script
+ M4· integration-> feature-readme-> README.md
